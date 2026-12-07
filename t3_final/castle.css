@@ -1,0 +1,119 @@
+
+/* ==========================================================
+   TELA INICIAL E DE CARREGAMENTO
+   ========================================================== */
+
+#loading-screen {
+    position: fixed;
+    inset: 0;
+    z-index: 5000;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.50),
+            rgba(0, 0, 0, 0.78)
+        ),
+        /* Imagem tirada do Pexels */
+        url('assets/image_page.jpg') center center / cover no-repeat;
+
+    color: white;
+    font-family: Georgia, serif;
+    text-align: center;
+}
+
+.loading-content {
+    width: min(90%, 600px);
+    padding: 30px;
+}
+
+.loading-content h1 {
+    margin-bottom: 15px;
+
+    font-size: clamp(32px, 5vw, 58px);
+    letter-spacing: 5px;
+
+    text-shadow: 0 3px 12px black;
+}
+
+.loading-subtitle {
+    margin-bottom: 40px;
+
+    font-size: 18px;
+    text-shadow: 0 2px 8px black;
+}
+
+/* Barra de progresso */
+
+.loading-progress-container {
+    width: 100%;
+    height: 20px;
+
+    overflow: hidden;
+
+    border: 2px solid #d5b477;
+    border-radius: 12px;
+
+    background: rgba(0, 0, 0, 0.7);
+}
+
+#loading-progress {
+    width: 0%;
+    height: 100%;
+
+    border-radius: 10px;
+
+    background: linear-gradient(
+        90deg,
+        #8b642c,
+        #e2bd72
+    );
+
+    transition: width 0.25s ease;
+}
+
+#loading-status {
+    margin: 15px 0 30px;
+
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+
+    text-shadow: 0 2px 5px black;
+}
+
+/* Botão START */
+
+#start-button {
+    padding: 15px 55px;
+
+    border: 2px solid #aaa;
+    border-radius: 6px;
+
+    background: #777;
+    color: white;
+
+    font-family: Georgia, serif;
+    font-size: 20px;
+    font-weight: bold;
+
+    cursor: not-allowed;
+    transition: background 0.2s, transform 0.2s;
+}
+
+#start-button:disabled {
+    opacity: 0.8;
+}
+
+#start-button:not(:disabled) {
+    border-color: #e2bd72;
+    background: #80602e;
+    cursor: pointer;
+}
+
+#start-button:not(:disabled):hover {
+    background: #a47a3b;
+    transform: scale(1.05);
+}

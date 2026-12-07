@@ -1,0 +1,24 @@
+Efeitos sonoros: Kenney (www.kenney.nl), licença CC0 (domínio público)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Arquivo                 Pacote          Arquivo original
+dano.ogg                Impact Sounds   impactPunch_heavy_000.ogg
+escudo.ogg              Impact Sounds   impactWood_heavy_000.ogg
+tiro_besta.ogg          RPG Audio       metalLatch.ogg
+pegar_cristal.ogg       Impact Sounds   impactGlass_light_000.ogg
+fantasma_atingido.ogg   Impact Sounds   impactSoft_heavy_000.ogg
+fantasma_tiro.ogg       Sci-fi Sounds   forceField_000.ogg
+fantasma_morte.ogg      Impact Sounds   impactBell_heavy_001.ogg
+porta.ogg               RPG Audio       doorOpen_1.ogg
+portal.ogg              RPG Audio       metalPot1.ogg
+cristal_pedestal.ogg    Impact Sounds   impactBell_heavy_000.ogg
+
+Páginas dos pacotes:
+https://kenney.nl/assets/impact-sounds
+https://kenney.nl/assets/rpg-audio
+https://kenney.nl/assets/sci-fi-sounds
+
+
+Música de fundo
+musica_castelo.mp3 = himmendal_2025_cellar_-_loop.mp3, "Castle Cellar", bobjt (CC0)
+  https://opengameart.org/content/castle-cellar

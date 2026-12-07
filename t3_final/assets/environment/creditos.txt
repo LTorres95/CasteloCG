@@ -1,0 +1,4 @@
+Torch (assets/environment/torch.glb)
+Autor: Quaternius
+Fonte: https://poly.pizza/m/Gq38E7hFZw
+Licenca: CC0 (dominio publico)
